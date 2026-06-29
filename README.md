@@ -1,4 +1,4 @@
-# 🤟 Sign Language Translator
+#  Sign Language Translator
 
 A real-time ASL (American Sign Language) hand sign translator that uses your webcam to detect hand gestures and convert them into letters — spell out full words letter by letter.
 
